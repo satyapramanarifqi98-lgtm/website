@@ -1,0 +1,7 @@
+{
+    "alice": {
+        "password": "password123",
+        "email": "sekolahcyber@evil.test",
+        "balance": 1000
+    }
+}
